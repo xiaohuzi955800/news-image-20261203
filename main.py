@@ -397,7 +397,7 @@ def build(version):
 
 
 def main():
-    version = "A"
+    version = "B"
     if len(sys.argv) > 1:
         version = sys.argv[1]
     cv, used = build(version)
